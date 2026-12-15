@@ -1,0 +1,8 @@
+{"level": 4, "ownLook": true, "use": "personal", "core": "today's sky at my place as a picture: sun, clouds or rain, no numbers", "asked": "only the sun, clouds or rain, no data, just movement and a good look", "theme": false, "build": "weather",
+"things": ["the sun disc", "a cumulus cloud", "rain streaks", "the sky gradient by hour", "the horizon", "the moon at night"],
+"ideas": [
+{"name": "Living sky", "body": "full-bleed sky gradient by condition and hour, a big flat sun disc or cloud shapes, rain streaks", "holds": "the shapes are the weather, the ground is the hour", "detail": "no numbers, no city", "own": true, "ground": "#4FA3E8 #8CC8F5 #FFD24A #FFFFFF dark #0E2340", "type": "rounded", "rows": "none", "fit": 5, "calm": false},
+{"name": "Window frame", "body": "a rounded window pane over a pale wall, sky inside", "holds": "the pane shows the sky", "detail": "no frame details", "own": false, "ground": "#EDE7DC #6FB1E6 #FFFFFF dark #1B1E24", "type": "rounded", "rows": "none", "fit": 3, "calm": false},
+{"name": "Horizon line", "body": "flat hills at the bottom, sky above, sun height by hour", "holds": "sun height is the time of day", "detail": "no labels", "own": true, "ground": "#7CC4F2 #3E8E5B #FFD24A dark #0B1A2E", "type": "rounded", "rows": "none", "fit": 4, "calm": false},
+{"name": "Plain card", "body": "white card, one large duotone weather icon in the accent", "holds": "the icon is the weather", "detail": "no picture", "own": false, "ground": "#FFFFFF #1C1C1E #F2A900 dark #1C1C1E", "type": "default", "rows": "none", "fit": 4, "calm": true}
+]}
